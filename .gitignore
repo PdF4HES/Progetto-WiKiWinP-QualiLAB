@@ -113,3 +113,6 @@ _attachments/
 
 # Personalizzazione cartella di Windows (icona, percorso dipendente dal PC)
 desktop.ini
+
+# Cache Smart Connections: rigenerabile, esclusa dal versioning (ADR-005)
+.smart-env/
